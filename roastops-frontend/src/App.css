@@ -1,0 +1,319 @@
+/* Global App Styles */
+body {
+  background-color: #f5f5f5;
+  font-family: 'Arial', sans-serif;
+  color: #4b2e2e;
+  margin: 0;
+  padding: 0;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: 20px;
+}
+
+
+
+
+/* Coffee theme colors */
+.text-coffee {
+  color: #6f4e37;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+}
+.btn-coffee:hover {
+  background-color: #5c3d2a;
+}
+
+/* Coffee Navbar */
+.coffee-navbar {
+  background-color: #5c4033; /* Coffee brown */
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.coffee-navbar .navbar-brand {
+  color: #f3e5ab;
+  font-weight: bold;
+}
+
+.coffee-navbar .nav-link {
+  color: #f1ede1;
+}
+
+.coffee-navbar .nav-link:hover {
+  color: #ffdd99;
+}
+
+.coffee-navbar .navbar-toggler {
+  border: none;
+}
+
+.coffee-navbar .navbar-toggler-icon {
+  background-color: #f3e5ab;
+  width: 25px;
+  height: 2px;
+  display: block;
+  position: relative;
+}
+.coffee-navbar .navbar-toggler-icon::before,
+.coffee-navbar .navbar-toggler-icon::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  width: 25px;
+  height: 2px;
+  background-color: #f3e5ab;
+}
+.coffee-navbar .navbar-toggler-icon::before {
+  top: -8px;
+}
+.coffee-navbar .navbar-toggler-icon::after {
+  top: 8px;
+}
+
+/* Buttons */
+.btn-coffee {
+  background-color: #7b4b3a;
+  color: #fff;
+  border: none;
+}
+
+.btn-coffee:hover {
+  background-color: #5c4033;
+}
+
+/* Page Headers */
+h1, h2, h3 {
+  color: #3e2723;
+}
+
+
+/* Home Page Styles  */
+
+.home-container {
+  min-height: 100vh;
+  background-color: #f4f1ee;
+  padding: 40px;
+}
+
+.home-card {
+  background-color: #fffaf6;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 400px;
+  width: 100%;
+  border: 1px solid #e0d7ce;
+}
+
+/* Coffee button style */
+.btn-coffee {
+  background-color: #6f4e37 !important;
+  color: #fff !important;
+  border: none !important;
+  transition: background-color 0.3s ease;
+}
+
+.btn-coffee:hover {
+  background-color: #827973 !important;
+  color: #fff !important;
+}
+
+
+/* General input spacing */
+input.form-control {
+  height: 45px;
+  font-size: 16px;
+}
+
+/* Register Page Styles - Coffee Theme */
+
+/* Reusing .home-container and .home-card from Home page */
+
+.form-select {
+  height: 45px;
+  font-size: 16px;
+}
+
+/* === NAVBAR === */
+.coffee-navbar {
+  background-color: #6f4e37;
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand,
+.navbar .navbar-text {
+  color: #fff !important;
+}
+
+.navbar .nav-link:hover {
+  color: #ffd7b5 !important;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+}
+
+.btn-coffee:hover {
+  background-color: #5c3c2d;
+  color: #fff;
+}
+
+/*roster*/
+
+.calendar-entries {
+  list-style: none;
+  padding: 0;
+  margin: 2px 0 0;
+}
+
+.calendar-entries li {
+  font-size: 0.7rem;
+  color: #4e342e;
+}
+
+.roster-container {
+  background-color: #f0f0f0;
+  padding: 20px;
+  min-height: calc(100vh - 56px);
+}
+
+/* Calendar Roster */
+.react-calendar {
+  width: 100%;
+  background-color: #fefbf7;
+  border: none;
+  border-radius: 8px;
+  font-family: sans-serif;
+}
+
+.react-calendar__tile--active {
+  background: #6f4e37 !important;
+  color: white !important;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: white;
+}
+
+.btn-coffee:hover {
+  background-color: #5c3d2e;
+}
+
+/* ========== TASKS PAGE ========== */
+.table thead.table-dark {
+  background-color: #4b3832;
+  color: #fff;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+}
+
+.btn-coffee:hover {
+  background-color: #5b3f2e;
+  color: #fff;
+}
+
+.card {
+  background-color: #fffaf0;
+  border: 1px solid #e0d4c3;
+}
+
+/* ===== USER MANAGEMENT PAGE ===== */
+.table thead.table-dark {
+  background-color: #4b3832;
+  color: #fff;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+}
+
+.btn-coffee:hover {
+  background-color: #5b3f2e;
+  color: #fff;
+}
+
+.card {
+  background-color: #fffaf0;
+  border: 1px solid #e0d4c3;
+}
+
+/* Dashboard */
+.dashboard-container {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.dashboard-sidebar {
+  background-color: #ffffff;
+  border-right: 1px solid #ddd;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: white;
+  border: none;
+}
+
+.btn-coffee:hover {
+  background-color: #5a3e2b;
+}
+
+
+/* Deliveries Page */
+.deliveries-container {
+  background: #f5f5f5;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.deliveries-container h2 {
+  color: #4b3832;
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #f8f9fa; /* Light gray background */
+  width: 250px;
+  min-height: calc(100vh - 56px); /* Full height minus navbar */
+  border-right: 1px solid #ddd;
+}
+
+/* Page content */
+.page-content {
+  background-color: #f0f0f0; /* Light gray background for all pages */
+  min-height: calc(100vh - 56px);
+}
+
+/* App wrapper to handle layout */
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
